@@ -188,11 +188,7 @@
                 }
 
             }
-
-
-
-            /*??*/
-            displayBoard;
+            return displayBoard;
 
         }
 
